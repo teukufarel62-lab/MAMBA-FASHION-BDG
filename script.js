@@ -1,5 +1,5 @@
   // ==========================================
-  // 1. NAVIGASI PINDAH HALAMAN (HOME VS KATALOG)
+  // 1. NAVIGASI PINDAH HALAMAN (HOME VS KATALOG
   // ==========================================
   const navHome = document.getElementById('navHome');
   const navProducts = document.getElementById('navProducts');
